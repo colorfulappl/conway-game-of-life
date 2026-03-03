@@ -4,9 +4,9 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-eframe = "0.31"
-egui = "0.31"
-rand = "0.9"
+eframe = "0.33"
+egui = "0.33"
+rand = "0.10"
 
 [profile.release]
 opt-level = 3

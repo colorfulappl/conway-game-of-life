@@ -1,5 +1,5 @@
 use eframe::egui::{self, Color32, Pos2, Rect, Sense, Stroke, Vec2};
-use rand::Rng;
+use rand::RngExt;
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 

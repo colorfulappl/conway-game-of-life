@@ -5,7 +5,7 @@
 A feature-rich desktop implementation of [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) built with Rust and the [egui](https://github.com/emilk/egui) / [eframe](https://github.com/emilk/egui/tree/master/crates/eframe) UI framework.
 
 ![Rust](https://img.shields.io/badge/Rust-2024_edition-orange?logo=rust)
-![egui](https://img.shields.io/badge/egui-0.31-blue)
+![egui](https://img.shields.io/badge/egui-0.33-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 ---
@@ -63,7 +63,7 @@ This implementation wraps the grid edges (toroidal topology), so cells on one ed
 
 ### Prerequisites
 
-- [Rust](https://www.rust-lang.org/tools/install) 1.85 or later (edition 2024)
+- [Rust](https://www.rust-lang.org/tools/install) 1.88 or later (edition 2024)
 - A system with a GPU / display server supported by `eframe` (Windows, macOS, or Linux with a Wayland/X11 compositor)
 
 ### Build & Run
@@ -176,9 +176,9 @@ conway_game_of_life/
 
 | Crate | Version | Purpose |
 |-------|---------|---------|
-| [`eframe`](https://crates.io/crates/eframe) | 0.31 | Native window + OpenGL/wgpu backend |
-| [`egui`](https://crates.io/crates/egui) | 0.31 | Immediate-mode GUI widgets |
-| [`rand`](https://crates.io/crates/rand) | 0.9 | Random cell generation |
+| [`eframe`](https://crates.io/crates/eframe) | 0.33 | Native window + OpenGL/wgpu backend |
+| [`egui`](https://crates.io/crates/egui) | 0.33 | Immediate-mode GUI widgets |
+| [`rand`](https://crates.io/crates/rand) | 0.10 | Random cell generation |
 
 ---
 
