@@ -1,0 +1,12 @@
+[package]
+name = "conway_game_of_life"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+rand = "0.9"
+
+[profile.release]
+opt-level = 3
